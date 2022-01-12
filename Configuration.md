@@ -1,4 +1,4 @@
-As you have seen in the previous sections, we can create our own result handlers and argument providers. 
+As you may have seen on other pages, we can create our own result handlers and argument providers.
 
 In order to create an argument provider, we need to implement the `HandlerMethodArgumentResolver` interface, and in order to create a result handler, we need to implement the `HandlerMethodReturnValueHandler` interface.
 
