@@ -1,3 +1,3 @@
-Springram is a library for working with telegrams using the spring framework.
+Springram is a framework for telegram based on spring framework.
 
-Check out the pages on the left for features.
+Check out the pages for features that you need.
